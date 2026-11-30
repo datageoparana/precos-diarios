@@ -19,7 +19,7 @@ jobs:
         uses: treosh/lighthouse-ci-action@3e7e23fb74242897f95c0ba9cabad3d0227b9b18 # v12
         with:
           urls: |
-            https://avnergomes.github.io/precos-diarios/
+            https://datageoparana.github.io/precos-diarios/
           budgetPath: .github/lighthouse-budget.json
           uploadArtifacts: true
           # Runner compartilhado tem variacao alta: medicoes de FCP na mesma

@@ -2,7 +2,7 @@
 
 Dashboard de cotacoes diarias de precos agricolas do Parana, com series historicas de 2003 ate o presente e previsoes geradas por machine learning, cobrindo produtos monitorados pelo SIMA/SEAB.
 
-**[Acessar dashboard](https://avnergomes.github.io/precos-diarios/)**
+**[Acessar dashboard](https://datageoparana.github.io/precos-diarios/)**
 
 Parte do ecossistema **[Datageo Parana](https://datageoparana.github.io)**.
 
@@ -102,7 +102,7 @@ O arquivo `links.txt` na raiz e estado interno do scraper (gerado diariamente po
 
 ```bash
 # Clone
-git clone https://github.com/avnergomes/precos-diarios.git
+git clone https://github.com/datageoparana/precos-diarios.git
 cd precos-diarios/dashboard
 
 # Instalar dependencias
@@ -128,4 +128,4 @@ O historico contem commits diarios de CSVs e JSONs desde 2003, resultando em um 
 
 ## Licenca
 
-Dados publicos. Dashboard desenvolvido por [Avner Gomes](https://avnergomes.github.io/portfolio/).
+Dados publicos. Dashboard em adoção pelo [IDR-Paraná](https://www.idrparana.pr.gov.br/).
