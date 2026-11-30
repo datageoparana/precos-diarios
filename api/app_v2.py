@@ -57,7 +57,7 @@ app = Flask(__name__)
 
 # CORS: restrict to GitHub Pages and localhost dev.
 # Override by setting CORS_ORIGINS env var (comma-separated list).
-_cors_default = "https://avnergomes.github.io"
+_cors_default = "https://datageoparana.github.io,https://avnergomes.github.io"
 _cors_origins = os.environ.get("CORS_ORIGINS", _cors_default).split(",")
 _cors_origins += ["http://localhost:3000", "http://localhost:5173", "http://127.0.0.1:5500"]
 CORS(app, origins=[o.strip() for o in _cors_origins])

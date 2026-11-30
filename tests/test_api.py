@@ -13,7 +13,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
 
 # Injeta chave de teste antes de importar o app
 os.environ.setdefault('API_KEY_FREE', 'test-key-free')
-os.environ.setdefault('CORS_ORIGINS', 'https://avnergomes.github.io')
+os.environ.pop('CORS_ORIGINS', None)  # exercita o default (painel em datageoparana.github.io)
 
 from api.app_v2 import app, _data_cache, _cache_timestamp, PROCESSED_DIR, JSON_DIR
 
@@ -147,10 +147,11 @@ def test_forecast_no_module_returns_503(client, monkeypatch):
 # 6. CORS: origem permitida recebe header, origem estranha não
 # ---------------------------------------------------------------------------
 
-def test_cors_allowed_origin(client):
-    r = client.get('/', headers={'Origin': 'https://avnergomes.github.io'})
+@pytest.mark.parametrize('origin', ['https://datageoparana.github.io', 'https://avnergomes.github.io'])
+def test_cors_allowed_origin(client, origin):
+    r = client.get('/', headers={'Origin': origin})
     assert r.status_code == 200
-    assert 'Access-Control-Allow-Origin' in r.headers
+    assert r.headers.get('Access-Control-Allow-Origin') == origin
 
 
 def test_cors_disallowed_origin(client):
