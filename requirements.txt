@@ -3,7 +3,7 @@
 # Web Framework
 flask~=3.0
 flask-cors~=6.0
-gunicorn~=23.0
+gunicorn~=27.0
 
 
 # Data processing
