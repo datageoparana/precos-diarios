@@ -15,7 +15,7 @@ xlrd~=2.0
 # Time Series Forecasting
 statsmodels>=0.14,<0.16
 scikit-learn~=1.5
-xgboost~=3.0
+xgboost~=3.4
 
 # HTTP requests & Web scraping
 requests~=2.31
