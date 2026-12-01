@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-30T17:29:18.554156+00:00",
+  "gerado_em": "2026-12-01T05:52:14.031973+00:00",
   "total": 13,
   "produtos": [
     {
@@ -11,7 +11,7 @@
         "xgboost",
         "baseline_naive"
       ],
-      "best_model": "xgboost"
+      "best_model": "random_forest"
     },
     {
       "produto": "Boi em pé",
@@ -24,7 +24,7 @@
         "xgboost",
         "baseline_naive"
       ],
-      "best_model": "auto_arima"
+      "best_model": "arima"
     },
     {
       "produto": "Café beneficiado bebida dura tipo 6",
@@ -37,7 +37,7 @@
         "xgboost",
         "baseline_naive"
       ],
-      "best_model": "arima"
+      "best_model": "linear"
     },
     {
       "produto": "Café em coco",
@@ -100,7 +100,7 @@
         "xgboost",
         "baseline_naive"
       ],
-      "best_model": "xgboost"
+      "best_model": "random_forest"
     },
     {
       "produto": "Milho amarelo tipo 1",
@@ -113,7 +113,7 @@
         "xgboost",
         "baseline_naive"
       ],
-      "best_model": "arima"
+      "best_model": "random_forest"
     },
     {
       "produto": "Soja industrial tipo 1",
@@ -126,7 +126,7 @@
         "xgboost",
         "baseline_naive"
       ],
-      "best_model": "auto_arima"
+      "best_model": "random_forest"
     },
     {
       "produto": "Suíno em pé tipo carne não integrado",
@@ -152,7 +152,7 @@
         "xgboost",
         "baseline_naive"
       ],
-      "best_model": "xgboost"
+      "best_model": "auto_arima"
     },
     {
       "produto": "Vaca em pé",
@@ -165,7 +165,7 @@
         "xgboost",
         "baseline_naive"
       ],
-      "best_model": "auto_arima"
+      "best_model": "arima"
     }
   ]
 }
