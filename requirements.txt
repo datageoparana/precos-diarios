@@ -22,4 +22,4 @@ requests~=2.31
 beautifulsoup4~=4.12
 
 # Optional: RAR support
-rarfile~=4.1
+rarfile~=4.5
