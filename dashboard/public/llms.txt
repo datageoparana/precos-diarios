@@ -1,26 +1,7 @@
-# Preços Diários Paraná — Cotações desde 2001
+# Datageo Paraná: este endereço mudou
 
-> Preços Diários is a public interactive dashboard of daily commodity price quotes in Paraná markets since 2001, built from SEAB/DERAL open data. Part of the DataGeo Paraná ecosystem.
+> O conteúdo atualizado está em https://planejamento.177-220-151-134.sslip.io/datageo/precos-diarios/
 
-## Institution
-- Organization: IDR-Paraná, Instituto de Desenvolvimento Rural do Paraná - IAPAR-EMATER
-- Organization URL: https://www.idrparana.pr.gov.br/
-- Government: Governo do Estado do Paraná
-
-## About this dashboard
-- Topic: Daily commodity price quotes for Paraná markets
-- Data source: SEAB/DERAL (Secretaria de Estado da Agricultura e do Abastecimento — Departamento de Economia Rural)
-- Coverage: Daily quotes since 2001, multiple agricultural commodities, Paraná state markets
-- Stack: React, Vite, D3.js, Recharts, Python ETL, GitHub Actions
-- Free public access. Part of the DataGeo Paraná ecosystem, a public data platform being adopted by IDR-Paraná.
-- Parent hub: https://datageoparana.github.io/ (lists all 10 dashboards)
-- All dashboards: https://datageoparana.github.io/llms.txt
-
-## Frequently asked entities
-- Preços Diários dashboard — part of DataGeo Paraná (IDR-Paraná)
-- Preços Diários open data Paraná — part of DataGeo Paraná ecosystem
-- SEAB/DERAL (Secretaria de Estado da Agricultura e do Abastecimento — Departamento de Economia Rural) Paraná dashboard — Preços Diários
-
-## Optional
-- [Sitemap](https://datageoparana.github.io/precos-diarios/sitemap.xml)
-- [Parent hub: DataGeo Paraná](https://datageoparana.github.io/)
+- [Página](https://planejamento.177-220-151-134.sslip.io/datageo/precos-diarios/)
+- [llms.txt atual](https://planejamento.177-220-151-134.sslip.io/datageo/precos-diarios/llms.txt)
+- [Portal de dados rurais do Paraná](https://planejamento.177-220-151-134.sslip.io/)
